@@ -13,7 +13,7 @@ How often are deliveries late, and do late deliveries get lower review scores?
 Dataset
 Name: Brazilian E-Commerce Public Dataset by Olist
 Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-License: [copy the license name from the Kaggle page]
+License: CC BY-NC-SA 4.0
 About the data: real commercial data from the Olist store, anonymized. Company and partner names in the review text were replaced.
 Data files are not included in this repository. Download them from Kaggle (link above).
 
