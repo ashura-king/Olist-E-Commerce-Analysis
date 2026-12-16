@@ -80,4 +80,4 @@ The data covers 2016 to 2018 and one marketplace, so results describe that perio
 Delivery lateness compares the delivered date with the estimated date, and only orders with a delivery date are counted.
 Credits
 
-Dataset by Olist, published on Kaggle. Analysis by [your name].
+Dataset by Olist, published on Kaggle. Analysis by Denzel Jay Benjamin.
